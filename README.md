@@ -8,7 +8,7 @@ An end-to-end data analytics project focused on analysing sales performance, pro
 - MySQL – Data Analysis
 - Power BI – Data Visualization
 - DAX – KPI Calculations
-- Statitcs
+- Statistcs
 
 ## Project Workflow
 
@@ -50,7 +50,7 @@ An end-to-end data analytics project focused on analysing sales performance, pro
 
 -- POWER BI: DAX Formulas, Queries, Slicers
 
--- Statitics
+-- Statistics
 
 ## Author
 Computer Science Undergraduate | Aspiring Data Analyst
